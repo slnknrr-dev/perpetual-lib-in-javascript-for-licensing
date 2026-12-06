@@ -140,7 +140,7 @@ export function sign(license: License, secret: Uint8Array, prefix: string): stri
 export function verify(text: string, opts: VerifyOptions): Verified {
   const fail = (error: VerifyError): Verified => ({ ok: false, error });
   const compact = text.replace(/[ \t\r\n]/g, "");
-  if (compact.length > MAX_TEXT) return fail("malformed");
+  if (utf8.encode(compact).length > MAX_TEXT) return fail("malformed"); // UTF-8 bytes, not UTF-16 units: SPEC §6 step 1
   const at = compact.indexOf(opts.prefix);
   if (opts.prefix === "" || at < 0) return fail("malformed");
   const bytes = decode(compact.slice(at + opts.prefix.length));

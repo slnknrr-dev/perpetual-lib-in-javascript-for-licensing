@@ -136,6 +136,9 @@ function verifyCases() {
     { case: "malformed_cut", text: base.slice(0, -10) },
     { case: "malformed_too_short", text: PREFIX + encode(bytes.slice(0, 64 + 16)) },
     { case: "malformed_too_long", text: "x".repeat(1100) + base },
+    // the limit counts UTF-8 bytes: 400 × "ж" = 800 bytes fits, 450 × "ж" = 900 bytes (588 UTF-16 units) does not
+    { case: "ok_unicode_label_under_limit", text: "ж".repeat(400) + base },
+    { case: "malformed_unicode_label_over_limit", text: "ж".repeat(450) + base },
     { case: "malformed_version_2", text: rawKey({ version: 2 }).key },
     { case: "malformed_version_0", text: rawKey({ version: 0 }).key },
     { case: "malformed_product_empty", text: rawKey({ product: new Uint8Array() }).key },

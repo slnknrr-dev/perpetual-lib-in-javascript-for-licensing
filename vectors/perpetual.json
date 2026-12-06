@@ -694,6 +694,38 @@
       "expect": "malformed"
     },
     {
+      "case": "ok_unicode_label_under_limit",
+      "text": "жжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжdemo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK-Twq_xkn-BPLsK7PUJVpTmxQG0MTbjEu0hgOnci2ZAP",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "ok",
+      "license": {
+        "kid": 1,
+        "product": "demo-app",
+        "id": 1,
+        "issued": 20794,
+        "updates_until": 21159,
+        "name": "Example Ltd"
+      }
+    },
+    {
+      "case": "malformed_unicode_label_over_limit",
+      "text": "жжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжжdemo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK-Twq_xkn-BPLsK7PUJVpTmxQG0MTbjEu0hgOnci2ZAP",
+      "prefix": "demo1.",
+      "product": "demo-app",
+      "trusted": [
+        1,
+        2
+      ],
+      "revoked": [],
+      "expect": "malformed"
+    },
+    {
       "case": "malformed_version_2",
       "text": "demo1.AgEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGQEHqMUN-RF0y-CaqKEFEbvtpwW--wZAP-LszihDz_0R2auNvaxj-m7ZtoE0Vz_8raiJwAxrcpjf8zp5DNq4LoC",
       "prefix": "demo1.",
