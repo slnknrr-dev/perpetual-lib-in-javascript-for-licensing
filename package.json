@@ -1,0 +1,22 @@
+{
+  "name": "perpetual-lib",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Perpetual license keys with an update window: Ed25519-signed, checked offline. Reference implementation.",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./src/index.ts",
+  "files": ["src", "vectors", "PERPETUAL_SPEC.md", "LICENSE"],
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "vectors": "bun tools/vectors.ts"
+  },
+  "dependencies": {
+    "@noble/curves": "2.4.0"
+  },
+  "devDependencies": {
+    "@types/bun": "1.4.5",
+    "typescript": "5.9.3"
+  }
+}
