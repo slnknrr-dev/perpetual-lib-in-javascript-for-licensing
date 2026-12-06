@@ -69,7 +69,7 @@ The steps run strictly in order; the first one that fails gives the error.
 
 | step | what | error |
 |---|---|---|
-| 1 | remove every SP, HT, CR, LF from the text; length over 1024 characters | `malformed` |
+| 1 | remove every SP, HT, CR, LF from the text; length over 1024 UTF-8 bytes | `malformed` |
 | 2 | find the first occurrence of the prefix; drop the text before it, the body is everything after | `malformed` if there is no prefix |
 | 3 | strict base64url (§2) | `malformed` |
 | 4 | length < 64 + 17; cut the last 64 bytes off as the signature | `malformed` |
