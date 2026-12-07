@@ -11,6 +11,8 @@ This is the reference implementation in TypeScript (Bun, `@noble/curves`). The f
 demo1.AQEIZGVtby1hcHABAAAAOlEAAKdSAAALRXhhbXBsZSBMdGT0-lStCH-6f-_5VBH3CPZMN85fKmdJhBqXDjyulNymK-Twq_xkn-BPLsK7PUJVpTmxQG0MTbjEu0hgOnci2ZAP
 ```
 
+Implementations checked against these vectors: [Rust](https://github.com/slnknrr-dev/perpetual-lib-in-rust-for-licensing) and [Zig](https://github.com/slnknrr-dev/perpetual-lib-in-zig-for-licensing) (Zig 0.17; branch `zig-0.14` for Zig 0.14).
+
 ## Use
 
 ```ts
